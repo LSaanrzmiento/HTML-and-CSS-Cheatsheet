@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML & CSS Cheatsheet</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="HTML">
+            <h1 class="title">HTML</h1>
+            <!--HTML: common tags-->
+            <div id="common_tags">
+                <h2>Common Tags</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Tag</h3></th>
+                            <th><h3>Name</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>&lt;h1-h6&gt;</td>
+                            <td>Headings (1-6)</td>
+                            <td>Define headings from most to least important</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;p&gt;</td>
+                            <td>Paragraph</td>
+                            <td>Defines a block of text</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;a&gt;</td>
+                            <td>Link</td>
+                            <td>Creates a hyperlink to a given link (attr. href=)</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;img&gt;</td>
+                            <td>Image</td>
+                            <td>Embeds an image from a given source (attr. src=), alt provides text if image fails to load</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;ul/ol&gt;</td>
+                            <td>Un/ordered list</td>
+                            <td>Creates an unoredered (bulleted) or ordered (numbered) list</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;li&gt;</td>
+                            <td>List item</td>
+                            <td>Creates a list item within ul/ol</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;table&gt;</td>
+                            <td>Table</td>
+                            <td>Creates a tabular display with rows and columns</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;tr&gt;</td>
+                            <td>Table row</td>
+                            <td>Creates a row within a table</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;td&gt;</td>
+                            <td>Table data</td>
+                            <td>Creates a data entry within a table row</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;th&gt;</td>
+                            <td>Table header</td>
+                            <td>Creates a header within a table row</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;div&gt;</td>
+                            <td>Division</td>
+                            <td>Generic contrainer for grouping andd styling content</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;span&gt;</td>
+                            <td>Span</td>
+                            <td>Inline container for styling specific text bits</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!--HTML: attributes-->
+            <div id="attributes">
+                <h2>Attributes</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Tag</h3></th>
+                            <th><h3>Name</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>class</td>
+                            <td>Class</td>
+                            <td>Assigns a CSS class for styling or scripting</td>
+                        </tr>
+                        <tr>
+                            <td>id</td>
+                            <td>ID</td>
+                            <td>Assigns a unique identifier to an element</td>
+                        </tr>
+                        <tr>
+                            <td>src</td>
+                            <td>Source</td>
+                            <td>Specificies the file path of an image, video, or script</td>
+                        </tr>
+                        <tr>
+                            <td>href</td>
+                            <td>Hypertext reference</td>
+                            <td>Specifies the destination URL for a hyperlink</td>
+                        </tr>
+                        <tr>
+                            <td>alt</td>
+                            <td>Alternative</td>
+                            <td>Provides text shown if the image can't load</td>
+                        </tr>
+                        <tr>
+                            <td>title</td>
+                            <td>Title</td>
+                            <td>Adds a tooltip when hovering over an element</td>
+                        </tr>
+                        <tr>
+                            <td>style</td>
+                            <td>Style</td>
+                            <td>Applies CSS directly within the tag (not best practice)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!--HTML: semantic tags-->
+            <div id="semantic tags">
+                <h2>Semantic Tags</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Tag</h3></th>
+                            <th><h3>Name</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>&lt;header&gt;</td>
+                            <td>Header</td>
+                            <td>Defines the top section or intro of a page or article</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;nav&gt;</td>
+                            <td>Navigation </td>
+                            <td>Defines a navigation section with links to other pages or parts within a page</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;main&gt;</td>
+                            <td>Main</td>
+                            <td>Represents the core content of a webpage</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;section&gt;</td>
+                            <td>Section</td>
+                            <td>Groups related content into thematic sections</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;article&gt;</td>
+                            <td>Article</td>
+                            <td>Defines independent, self-contained content</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;aside&gt;</td>
+                            <td>Aside</td>
+                            <td>Contains supplementary or related information</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;footer&gt;</td>
+                            <td>Footer</td>
+                            <td>Defines the footer content at the bottom of a page</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="CSS">
+            <h1 class="title">CSS</h1>
+            <!--CSS: selectors-->
+            <div id="selectors">
+                <h2>Selectors</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Selector</h3></th>
+                            <th><h3>Example</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Element selector</td>
+                            <td> p { color: blue }</td>
+                            <td>Targets all elements of a given type</td>
+                        </tr>
+                        <tr>
+                            <td>Class selector</td>
+                            <td> .btn { background: red }</td>
+                            <td>Targets all elements of a given class</td>
+                        </tr>
+                        <tr>
+                            <td>ID selector</td>
+                            <td> #main { padding: 20px }</td>
+                            <td>Targets an element with a unique ID</td>
+                        </tr>
+                        <tr>
+                            <td>Descendant selector</td>
+                            <td> ul li { color: grey }</td>
+                            <td>Targets elements nested inside other elements</td>
+                        </tr>
+                        <tr>
+                            <td>Pseudo-class selector</td>
+                            <td> a:hover { color: green }</td>
+                            <td>Applies styles when an element is in a specific state</td>
+                        </tr>
+                        <tr>
+                            <td>Universal selector</td>
+                            <td> * { box-sizing: border-box }</td>
+                            <td>Targets all elements on the page</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!--CSS: properties-->
+            <div id="properties">
+                <h2>Properties</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Property</h3></th>
+                            <th><h3>Example</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>color</td>
+                            <td>color:FF0008 </td>
+                            <td>Changes text color, can use color name, hex, rgb, lsr, and rgba</td>
+                        </tr>
+                        <tr>
+                            <td>background-color</td>
+                            <td>background-color: lightgray</td>
+                            <td>Sets the backgroung color</td>
+                        </tr>
+                        <tr>
+                            <td>font-family</td>
+                            <td>font-family: Arial, sans-serif</td>
+                            <td>Defines the typeface of the text, if unavailable, next listed font is used</td>
+                        </tr>
+                        <tr>
+                            <td>font-size</td>
+                            <td>font-size: 16px</td>
+                            <td>Adjusts the size of the text</td>
+                        </tr>
+                        <tr>
+                            <td>border</td>
+                            <td>border: 1px solid black</td>
+                            <td>Adds and customises borders</td>
+                        </tr>
+                        <tr>
+                            <td>display</td>
+                            <td>display: block</td>
+                            <td>Controls layout display (block, inline, flex, grid, etc.)</td>
+                        </tr>
+                        <tr>
+                            <td>width / height</td>
+                            <td>witdh: 100px; height: auto</td>
+                            <td>Sets the element's dimensions</td>
+                        </tr>
+                        <tr>
+                            <td>opacity</td>
+                            <td>opacity: 0.8</td>
+                            <td>Adjusts transparency level</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!--CSS: box model-->
+            <div id="box_model">
+                <h2>Box Model</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Component</h3></th>
+                            <th><h3>Example</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>margin</td>
+                            <td>margin: 20px</td>
+                            <td>Space outside an element's border</td>
+                        </tr>
+                        <tr>
+                            <td>border</td>
+                            <td>border: 1px solid black</td>
+                            <td>Outlines the element's padding and content</td>
+                        </tr>
+                        <tr>
+                            <td>padding</td>
+                            <td>padding: 10px</td>
+                            <td>Spacing between content and border</td>
+                        </tr>
+                        <tr>
+                            <td>content</td>
+                            <td>width: 300px; height: 150px</td>
+                            <td>The main area that holds text or other items</td>
+                        </tr>
+                        <tr>
+                            <td>box-sizing</td>
+                            <td>box-sizing: border-box</td>
+                            <td>border-box includes padding and border within total width/height</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!--CSS: text styling-->
+            <div id="text_styling">
+                <h2>Text Styling</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Property</h3></th>
+                            <th><h3>Example</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>text-align</td>
+                            <td>text-align: center</td>
+                            <td>Aligns inline text horizontally</td>
+                        </tr>
+                        <tr>
+                            <td>font-weight</td>
+                            <td>font-weight: bold</td>
+                            <td>Determines the thickness of text</td>
+                        </tr>
+                        <tr>
+                            <td>line-height</td>
+                            <td>line-height: 1.5</td>
+                            <td>Controls vertical spacing between lines</td>
+                        </tr>
+                        <tr>
+                            <td>text-transform</td>
+                            <td>text-transfrom: uppercase</td>
+                            <td>Converts text to uppercase, lowercase, capitalized, etc.</td>
+                        </tr>
+                        <tr>
+                            <td>text-decoration</td>
+                            <td>text-decoration: underline</td>
+                            <td>Adds or removes decoration (underline, line-through)</td>
+                        </tr>
+                        <tr>
+                            <td>letter-spacing</td>
+                            <td>letter-spacing: 1px</td>
+                            <td>Adjusts spacing between letter</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!--CSS: layout-->
+            <div id="layout">
+                <h2>Layout</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Property/Concept</h3></th>
+                            <th><h3>Example</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="concept">Flexbox</td>
+                            <td>display: flex; justify-content: space between</td>
+                            <td>Creates flexible, responsive layouts</td>
+                        </tr>
+                        <tr>
+                            <td class="concept">Grid</td>
+                            <td>display: grid; grid-template-columns: repeat(3, 1fr)</td>
+                            <td>Defines a grid layout for columns and rows</td>
+                        </tr>
+                        <tr>
+                            <td>position</td>
+                            <td>position: absolute; top: 10px; left: 20px</td>
+                            <td>Controls how elements are positioned in the document</td>
+                        </tr>
+                        <tr>
+                            <td>float</td>
+                            <td>float: right</td>
+                            <td>Moves elements left or right, allowing text wrapping</td>
+                        </tr>
+                        <tr>
+                            <td>clear</td>
+                            <td>clear: both</td>
+                            <td>Prevents floats from overlapping the element</td>
+                        </tr>
+                        <tr>
+                            <td>z-index</td>
+                            <td>z-index: 10</td>
+                            <td>Manages stacking order of positioned elements</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!--How to link CSS to HTML-->
+            <div id="linking">
+                <h2>How to link CSS to HTML</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Method</h3></th>
+                            <th><h3>Example</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="concept">External</td>
+                            <td>&lt;link rel="stylesheet" href="styles.css"&gt;</td>
+                            <td>Links an exteral stylesheet (best practice)</td>
+                        </tr>
+                        <tr>
+                            <td class="concept">Internal</td>
+                            <td>&lt;style&gt;body { color: black; }&lt;/style&gt;</td>
+                            <td>Embeds CSS directly within the head section</td>
+                        </tr>
+                        <tr>
+                            <td class="concept">Internal</td>
+                            <td>&lt;p style="color: red;"&gt;Text&lt;/p&gt;</td>
+                            <td>Applies CSS directly inside an element tag</td>
+                        </tr>
+                    </tbody>    
+                </table>
+            </div>
+
+            <!--How to import Fonts-->
+            <div id="import_fonts">
+                <h2>How to import fonts</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><h3>Method</h3></th>
+                            <th><h3>Example</h3></th>
+                            <th><h3>Description</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="concept">Using Google Fonts (via link)</td>
+                            <td>&lt;link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet"&gt;</td>
+                            <td>Adds the font link inside the head of your HTML file</td>
+                        </tr>
+                        <tr>
+                            <td class="concept">Using @import in CSS</td>
+                            <td>@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');</td>
+                            <td>Adds the font directly inside your CSS file (place it at the top)</td>
+                        </tr>
+                        <tr>
+                            <td class="concept">Applying the font</td>
+                            <td>font-family: Arial</td>
+                            <td>Sets the chosen font across the page</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </body>
+</html>
